@@ -16,3 +16,4 @@ gTTS
 edge-tts
 
 beautifulsoup4
+
