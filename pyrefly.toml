@@ -1,0 +1,3 @@
+python-interpreter-path = "C:/Users/RAVINA S/anaconda3/python.exe"
+search-path = ["server", "."]
+project-excludes = ["**/__pyrefly_virtual__/**", "**/node_modules/**"]
