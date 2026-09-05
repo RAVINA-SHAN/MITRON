@@ -14,3 +14,5 @@ groq
 aiohttp
 gTTS
 edge-tts
+
+beautifulsoup4
